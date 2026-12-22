@@ -132,7 +132,7 @@ interface Repo {
 const repoNotes: Record<string, string> = {
   MohamadKanso: "GitHub profile and public build index",
   WorkflowForge: "Workflow intelligence from messy operational context",
-  VoiceSafeKit: "Privacy and safety for local voice assistants",
+  VoiceSafeKit: "Keeps spoken private details from voice AI",
   CodeSentry: "Local AI code review and auto-fix",
   SignalBrief: "Multi-agent executive research briefings",
   IncidentForge: "RCA evaluation for AI SRE agents",

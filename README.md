@@ -15,9 +15,9 @@ Motion uses GSAP + ScrollTrigger, Lenis and SplitType, loaded after first paint 
 ## Featured work
 
 1. Hermes Agent — open-source contributions ([the record](https://mohamadkanso.github.io/hermes-contributions/))
-2. SignalBrief
-3. IncidentForge
-4. VoiceSafeKit
+2. VoiceSafeKit
+3. SignalBrief
+4. IncidentForge
 5. CodeSentry
 6. WorkflowForge
 7. Intent Graph

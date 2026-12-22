@@ -152,9 +152,30 @@
             </a>
           </li>
 
+          <li class="project" id="voicesafekit">
+            <div class="project-text">
+              <p class="project-meta"><span>02</span> voice privacy</p>
+              <h3>VoiceSafeKit</h3>
+              <p class="project-thesis">Hides card numbers, codes and emails people say out loud, before a voice AI sees them.</p>
+              <dl class="project-facts">
+                <div><dt>problem</dt><dd>Privacy filters look for written digits. Callers say “four two four two”, spell out names and give numbers a few digits at a time.</dd></div>
+                <div><dt>what i built</dt><dd>A Python package that follows the call and swaps private details for placeholders. It plugs into Pipecat, LiveKit, Open WebUI and LiteLLM. <code>pip install voicesafekit</code></dd></div>
+                <div><dt>proof</dt><dd>Protects 93% of private details on 723 recorded phone calls. Microsoft Presidio protects 47%. The benchmark is public.</dd></div>
+              </dl>
+              <p class="project-links">
+                <a class="link link-strong" href="https://mohamadkanso.github.io/VoiceSafeKit/" target="_blank" rel="noopener">open the demo ↗</a>
+                <a class="link" href="https://github.com/MohamadKanso/VoiceSafeKit" target="_blank" rel="noopener">source ↗</a>
+                <a class="link" href="https://pypi.org/project/voicesafekit/" target="_blank" rel="noopener">pypi ↗</a>
+              </p>
+            </div>
+            <a class="shot" href="https://mohamadkanso.github.io/VoiceSafeKit/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+              <img src="/assets/shots/voicesafekit-720.jpg" srcset="/assets/shots/voicesafekit-720.jpg 720w, /assets/shots/voicesafekit.jpg 1280w" sizes="(min-width: 980px) 52vw, 100vw" width="1280" height="800" alt="" loading="lazy" decoding="async">
+            </a>
+          </li>
+
           <li class="project" id="signalbrief">
             <div class="project-text">
-              <p class="project-meta"><span>02</span> agent systems</p>
+              <p class="project-meta"><span>03</span> agent systems</p>
               <h3>SignalBrief</h3>
               <p class="project-thesis">Six specialist agents assemble an executive briefing without losing the evidence.</p>
               <dl class="project-facts">
@@ -174,7 +195,7 @@
 
           <li class="project" id="incidentforge">
             <div class="project-text">
-              <p class="project-meta"><span>03</span> ai evaluation</p>
+              <p class="project-meta"><span>04</span> ai evaluation</p>
               <h3>IncidentForge</h3>
               <p class="project-thesis">A proving ground for AI agents that claim they can diagnose production incidents.</p>
               <dl class="project-facts">
@@ -189,26 +210,6 @@
             </div>
             <a class="shot" href="https://mohamadkanso.github.io/IncidentForge/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
               <img src="/assets/shots/incidentforge-720.jpg" srcset="/assets/shots/incidentforge-720.jpg 720w, /assets/shots/incidentforge.jpg 1280w" sizes="(min-width: 980px) 52vw, 100vw" width="1280" height="800" alt="" loading="lazy" decoding="async">
-            </a>
-          </li>
-
-          <li class="project" id="voicesafekit">
-            <div class="project-text">
-              <p class="project-meta"><span>04</span> voice privacy</p>
-              <h3>VoiceSafeKit</h3>
-              <p class="project-thesis">A safety gate for voice assistants, before sensitive words reach an LLM.</p>
-              <dl class="project-facts">
-                <div><dt>problem</dt><dd>Raw voice transcripts can quietly contain credentials, identity data and private context.</dd></div>
-                <div><dt>what i built</dt><dd>Classifies every transcript as SAFE, REDACT, REVIEW or BLOCK, with browser recording and CLI support.</dd></div>
-                <div><dt>proof</dt><dd>Local-first, open source and built around visible decisions.</dd></div>
-              </dl>
-              <p class="project-links">
-                <a class="link link-strong" href="https://mohamadkanso.github.io/VoiceSafeKit/" target="_blank" rel="noopener">open the demo ↗</a>
-                <a class="link" href="https://github.com/MohamadKanso/VoiceSafeKit" target="_blank" rel="noopener">source ↗</a>
-              </p>
-            </div>
-            <a class="shot" href="https://mohamadkanso.github.io/VoiceSafeKit/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
-              <img src="/assets/shots/voicesafekit-720.jpg" srcset="/assets/shots/voicesafekit-720.jpg 720w, /assets/shots/voicesafekit.jpg 1280w" sizes="(min-width: 980px) 52vw, 100vw" width="1280" height="800" alt="" loading="lazy" decoding="async">
             </a>
           </li>
 
@@ -525,9 +526,9 @@
       <p class="brief-label">highest-impact work</p>
       <ul class="brief-work">
         <li><a href="#hermes-agent" data-close><b>Hermes Agent</b><span>open-source agent contributions</span></a></li>
+        <li><a href="#voicesafekit" data-close><b>VoiceSafeKit</b><span>keeps spoken private details from voice AI</span></a></li>
         <li><a href="#signalbrief" data-close><b>SignalBrief</b><span>multi-agent executive briefings</span></a></li>
         <li><a href="#incidentforge" data-close><b>IncidentForge</b><span>evaluation for AI SRE agents</span></a></li>
-        <li><a href="#voicesafekit" data-close><b>VoiceSafeKit</b><span>safety gate for voice assistants</span></a></li>
       </ul>
       <p class="brief-actions">
         <a class="link link-strong" href="/assets/cv/mohamad-kanso-data-ai-engineer-cv.pdf" download>download cv ↓</a>
